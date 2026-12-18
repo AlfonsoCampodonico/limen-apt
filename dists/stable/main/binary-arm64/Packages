@@ -1,0 +1,79 @@
+Package: limen
+Version: 0.9.2
+Architecture: arm64
+Maintainer: Limen <hello@limen-lang.org>
+Installed-Size: 21640
+Depends: libc6 (>= 2.35), libssl3, gcc | clang, libc6-dev
+Recommends: libsqlite3-dev, libssl-dev
+Section: devel
+Priority: optional
+Homepage: https://limen-lang.org
+Filename: pool/main/l/limen/limen_0.9.2_arm64.deb
+Size: 5463380
+MD5sum: 547ac83554b6b5b31ce2e45508424767
+SHA1: c7b04cc8971e06c4cb7d11b468512cae31cfae5b
+SHA256: c7552c1909b49b0f7123e8901f20271686a600404c759410e84b3d34fb213a0d
+Description: small compiled language where I/O needs a capability
+ Limen code can only reach files, the network, the clock and other
+ programs through capabilities it was handed. Programs compile through C,
+ so a C compiler is needed.
+
+Package: limen
+Version: 0.9.3
+Architecture: arm64
+Maintainer: Limen <hello@limen-lang.org>
+Installed-Size: 22392
+Depends: libc6 (>= 2.35), libssl3, gcc | clang, libc6-dev
+Recommends: libsqlite3-dev, libssl-dev
+Section: devel
+Priority: optional
+Homepage: https://limen-lang.org
+Filename: pool/main/l/limen/limen_0.9.3_arm64.deb
+Size: 5933496
+MD5sum: 1a0fe22ce5fd80f44358f4c1e16843df
+SHA1: 8c6cc9a66c3c35fcb31b04f18e258d8776d68b78
+SHA256: 9cdcc87f1921f1f6383cc407d7ea0aae6aac4c9bac1ed1049a1737d29b5b9966
+Description: small compiled language where I/O needs a capability
+ Limen code can only reach files, the network, the clock and other
+ programs through capabilities it was handed. Programs compile through C,
+ so a C compiler is needed.
+
+Package: limen
+Version: 0.9.4
+Architecture: arm64
+Maintainer: Limen <hello@limen-lang.org>
+Installed-Size: 22480
+Depends: libc6 (>= 2.35), libssl3, gcc | clang, libc6-dev
+Recommends: libsqlite3-dev, libssl-dev
+Section: devel
+Priority: optional
+Homepage: https://limen-lang.org
+Filename: pool/main/l/limen/limen_0.9.4_arm64.deb
+Size: 6048112
+MD5sum: 91df6347a0b2fc108bd66dfc335ea333
+SHA1: 4a5b1cb8fcc54f59879b776a8b4217ced02341e4
+SHA256: 955d1bd145d873b34ca58c7aa4126e8b5909aad4929d9434e70786743bc1f817
+Description: small compiled language where I/O needs a capability
+ Limen code can only reach files, the network, the clock and other
+ programs through capabilities it was handed. Programs compile through C,
+ so a C compiler is needed.
+
+Package: limen
+Version: 0.9.5
+Architecture: arm64
+Maintainer: Limen <hello@limen-lang.org>
+Installed-Size: 25116
+Depends: libc6 (>= 2.35), libssl3, gcc | clang, libc6-dev
+Recommends: libsqlite3-dev, libssl-dev
+Section: devel
+Priority: optional
+Homepage: https://limen-lang.org
+Filename: pool/main/l/limen/limen_0.9.5_arm64.deb
+Size: 6883792
+MD5sum: a4cc5bb20aed8e4caa9426a0ed43a061
+SHA1: 13a03037137cf9da2ede7fcc6f144e0a6493b53f
+SHA256: 56d554dddcb4bbe70afc093b1754df7101d573f19395ba339107ec392077adc6
+Description: small compiled language where I/O needs a capability
+ Limen code can only reach files, the network, the clock and other
+ programs through capabilities it was handed. Programs compile through C,
+ so a C compiler is needed.

@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Limen
+Label: Limen
+Suite: stable
+Codename: stable
+Date: Fri, 18 Dec 2026 19:21:00 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Limen, a small compiled language where I/O needs a capability
+SHA256:
+ 93e9b9020858655ac8cc3b71ed66b037ac55ea4893c1a13639dfc63e45c79141             2951 main/binary-amd64/Packages
+ 3be105d3fd85d9236392b59ffb5d3652397a496e404ddaadb40ac54c31d83497              852 main/binary-amd64/Packages.gz
+ 26fa3096c914debc787bbf44c4146d53f3c316bf29f6685a3b60187933b62596             2951 main/binary-arm64/Packages
+ 7f28358f844c1acd61cefe2179f27268c9a9ba8775f857fa3a5ba443d9761f42              855 main/binary-arm64/Packages.gz
+SHA512:
+ a52d81a4480dd20aaa25f5be83a5cb53ceafa00f92f269b7a3bffd6694462783d4ecf4e23cbe57baf81980b555d8234a6a5e7be2dc90f44821967358dd50602e             2951 main/binary-amd64/Packages
+ a2c2501bd90aa093f77522a624f574e7d580f7a4f35069c8300a5a2e0cf27ad7afa8bc40442ace622b64a0a4cab1d75602e167b18282858a94bc18dc41d8636e              852 main/binary-amd64/Packages.gz
+ cfeff7b9ba8c1271be1863338e255b488ff11c6dfe9769206809d3bbf21401c41ad49c353fccddf5aae37e0df00ec9cf4abc5c4a94e9ca306369e933d26ed2b0             2951 main/binary-arm64/Packages
+ bce96b0208f40410cf5ed67a7cbef064b82f618642301b524768cd44e2041bbf614e760d7ea383a39c374351b2d66961cc3ddcc5b6608936fc73e7199f34c61a              855 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQQVVDKFEAHbrLKuK3v2r4aTQzYa9QUCayWHnBsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQ9q+Gk0M2GvV8sgEAi8OixMr/5e+Z/S4rroOz
+phF3AkiE+3uEPF4nahV/lYIA/jEfRyYndKDKDvIt0fxmRktCVe2gUagncDejI0QN
+hC4P
+=iZ4Y
+-----END PGP SIGNATURE-----
