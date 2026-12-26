@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limen's apt repository</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1rem}pre{background:#f4f4f4;padding:1rem;overflow-x:auto}code{font-size:.9em}</style>
+<h1>Limen's apt repository</h1>
+<p>Limen 0.9.23 for Debian 12+ and Ubuntu 22.04+, on amd64 and arm64. To add it:</p>
+<pre><code>sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://alfonsocampodonico.github.io/limen-apt/limen.gpg | sudo tee /etc/apt/keyrings/limen.gpg &gt;/dev/null
+echo "deb [signed-by=/etc/apt/keyrings/limen.gpg] https://alfonsocampodonico.github.io/limen-apt stable main" | sudo tee /etc/apt/sources.list.d/limen.list
+sudo apt update &amp;&amp; sudo apt install limen</code></pre>
+<p>Tools written in Limen are here too, to <code>apt install</code> by name: limq.</p>
+<p>Then <code>sudo apt upgrade</code> brings each new release. The indexes are signed with
+<a href="limen.asc">this key</a>, fingerprint <code>155432851001DBACB2AE2B7BF6AF869343361AF5</code>.</p>
+<p><a href="https://book.limen-lang.org">The Limen Book</a></p>
+</html>
