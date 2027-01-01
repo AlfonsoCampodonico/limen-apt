@@ -1,0 +1,18 @@
+Origin: Limen
+Label: Limen
+Suite: stable
+Codename: stable
+Date: Fri, 01 Jan 2027 19:46:05 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Limen, a small compiled language where I/O needs a capability
+SHA256:
+ de3400048fb2dd0987533929071010537a052ee26beb04a3ee9b8b1e8ec02d44             4242 main/binary-amd64/Packages
+ 062553dd90b695d9b06d642f9ab57fecc017960213a1988d6b9b47e8d465fb0d             1214 main/binary-amd64/Packages.gz
+ 5b20016d92070e67ec55712c30c4bde8d544a99a3f10375a6f80bbb4f73b3ed1             4241 main/binary-arm64/Packages
+ 78fe89e8e0ad903fc70250c97f3b5627b286115de8d134f3e99a090fdf7b8929             1214 main/binary-arm64/Packages.gz
+SHA512:
+ d585ff96ca4bf904f8f5f02a57da346d603f7fdd401945347b38a7c7d715beed8651e57aab4101c8b086b78e98876b318eb3c81d26f2b99be596e52710dfadcd             4242 main/binary-amd64/Packages
+ 820680cc6a389635134c8760f10a58cba6c7d3940d958212a9e0361942d33bda37c073fd574046c2f4ebfd8da28f1eeca23881d984f62ed9e5af08c94547767f             1214 main/binary-amd64/Packages.gz
+ ee20a31f2239cccfea44fe8cc1c189c781bbf83ee314cf87b2d5b6a9d30c33d099f98778a6d95cda6d2bd38e0a162a019a9c90af79127677a177b2e303a5ca3f             4241 main/binary-arm64/Packages
+ 91e3237f25632cbf91a842f75e82f7ab473fdd7cbcc81006a828d9727026b17f5f12fe8383d4361e80126683d0af6a9e42b1cd72bf36d9f647d42e30c22d7810             1214 main/binary-arm64/Packages.gz

@@ -1,0 +1,116 @@
+Package: limen
+Version: 0.9.29
+Architecture: arm64
+Maintainer: Limen <hello@limen-lang.org>
+Installed-Size: 29292
+Depends: libc6 (>= 2.35), libssl3, gcc | clang, libc6-dev
+Recommends: libsqlite3-dev, libssl-dev
+Section: devel
+Priority: optional
+Homepage: https://limen-lang.org
+Filename: pool/main/l/limen/limen_0.9.29_arm64.deb
+Size: 7924036
+MD5sum: 30d1d89d025af4903ffd569014cc9fa2
+SHA1: 2fbe6d609723b0193800395751efce0c638137ca
+SHA256: f04d8fee94fcd0f5ae914b13db445f1d9e3b14be194d27a1ea1c0a033b20002b
+Description: small compiled language where I/O needs a capability
+ Limen code can only reach files, the network, the clock and other
+ programs through capabilities it was handed. Release builds go through a C
+ compiler.
+
+Package: limen
+Version: 0.9.30
+Architecture: arm64
+Maintainer: Limen <hello@limen-lang.org>
+Installed-Size: 29308
+Depends: libc6 (>= 2.35), libssl3, gcc | clang, libc6-dev
+Recommends: libsqlite3-dev, libssl-dev
+Section: devel
+Priority: optional
+Homepage: https://limen-lang.org
+Filename: pool/main/l/limen/limen_0.9.30_arm64.deb
+Size: 7919516
+MD5sum: ab7645013339b84a828abfc966627b3c
+SHA1: 284a5357ca5eb9849fa48b5d9152215df19236af
+SHA256: 2584010e78755dbee40545e245a55b83a8f474d4b83a73ff2afecd94f149775f
+Description: small compiled language where I/O needs a capability
+ Limen code can only reach files, the network, the clock and other
+ programs through capabilities it was handed. Release builds go through a C
+ compiler.
+
+Package: limen
+Version: 0.9.31
+Architecture: arm64
+Maintainer: Limen <hello@limen-lang.org>
+Installed-Size: 30336
+Depends: libc6 (>= 2.35), libssl3, gcc | clang, libc6-dev
+Recommends: libsqlite3-dev, libssl-dev
+Section: devel
+Priority: optional
+Homepage: https://limen-lang.org
+Filename: pool/main/l/limen/limen_0.9.31_arm64.deb
+Size: 8206732
+MD5sum: 182ca46b3103cb302b822f37e9481117
+SHA1: ef6dbf23a99667edf1d4bbcd73116451f6a212a8
+SHA256: 5c3d339702a86ede1490b412b05f06a0a2881bdedad4c10b47906a60bb9cac41
+Description: small compiled language where I/O needs a capability
+ Limen code can only reach files, the network, the clock and other
+ programs through capabilities it was handed. Release builds go through a C
+ compiler.
+
+Package: limen
+Version: 0.9.32
+Architecture: arm64
+Maintainer: Limen <hello@limen-lang.org>
+Installed-Size: 30344
+Depends: libc6 (>= 2.35), libssl3, gcc | clang, libc6-dev
+Recommends: libsqlite3-dev, libssl-dev
+Section: devel
+Priority: optional
+Homepage: https://limen-lang.org
+Filename: pool/main/l/limen/limen_0.9.32_arm64.deb
+Size: 8208992
+MD5sum: ac21153ec743577391db8bac128017f3
+SHA1: bde052b4ab17060c707b482948e368803dc802ab
+SHA256: 030226e1eb8d808552b32e7eec8a1561ed67ff28f039b190e8c4c5539b216109
+Description: small compiled language where I/O needs a capability
+ Limen code can only reach files, the network, the clock and other
+ programs through capabilities it was handed. Release builds go through a C
+ compiler.
+
+Package: limen
+Version: 0.9.33
+Architecture: arm64
+Maintainer: Limen <hello@limen-lang.org>
+Installed-Size: 34988
+Depends: libc6 (>= 2.35), libssl3, gcc | clang, libc6-dev
+Recommends: libsqlite3-dev, libssl-dev
+Section: devel
+Priority: optional
+Homepage: https://limen-lang.org
+Filename: pool/main/l/limen/limen_0.9.33_arm64.deb
+Size: 9513336
+MD5sum: 8a566e098ae1825e206155e0934bc0e6
+SHA1: cae7415cf259aefd7e4b9db79948df59b78889e7
+SHA256: fa352c9341dd75ce0254ecd14c5d965b98caa7e69026725016fbbf7c1262a94c
+Description: small compiled language where I/O needs a capability
+ Limen code can only reach files, the network, the clock and other
+ programs through capabilities it was handed. Release builds go through a C
+ compiler.
+
+Package: limq
+Version: 0.1.0
+Architecture: arm64
+Maintainer: Limen <hello@limen-lang.org>
+Installed-Size: 2152
+Section: utils
+Priority: optional
+Homepage: https://github.com/AlfonsoCampodonico/limq
+Filename: pool/main/l/limq/limq_0.1.0_arm64.deb
+Size: 645044
+MD5sum: a7183be44bb4807142c0c758fb7d6cb9
+SHA1: 3ab5bb61ef08064721b5430ac2503921698ce4d5
+SHA256: 9ed16c0ec91f7d352a3de841b8a8ab40a70f6a2a33f4c22fc6f0042ce5c79990
+Description: jq's filter language over JSON and YAML
+ limq runs jq filters on JSON and YAML. Editing a YAML file keeps its
+ comments and layout. It can read only the files its command line names.
